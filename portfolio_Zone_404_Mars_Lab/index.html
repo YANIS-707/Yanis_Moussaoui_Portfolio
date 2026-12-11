@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanis Moussaoui — Portfolio</title>
+<meta name="description" content="Portfolio de Yanis Moussaoui, étudiant en Master 2 Perception Artificielle et Robotique. Candidature au stage Real-Time Visual Servoing, Zone 404 Mars Lab.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-lang="fr">
+
+<header class="nav">
+  <a class="logo" href="#accueil">YANIS<span>.</span></a>
+  <ul>
+    <li><a href="#parcours"><span class="fr">Parcours</span><span class="en">Background</span></a></li>
+    <li><a href="#experience"><span class="fr">Expériences</span><span class="en">Experience</span></a></li>
+    <li><a href="#projets"><span class="fr">Projets</span><span class="en">Projects</span></a></li>
+    <li><a href="#stage"><span class="fr">Le stage</span><span class="en">The internship</span></a></li>
+    <li><a href="#competences"><span class="fr">Compétences</span><span class="en">Skills</span></a></li>
+    <li><button class="lang" id="langBtn" type="button" aria-label="Changer de langue / Switch language">EN</button></li>
+  </ul>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="accueil">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Yanis Moussaoui</p>
+      <h1 class="fr">Du pixel au <em>geste.</em></h1>
+      <h1 class="en">From pixel to <em>motion.</em></h1>
+      <p class="lead fr">Perception artificielle, vision par ordinateur et robotique. Étudiant en Master 2 Perception Artificielle et Robotique, je m'intéresse à la perception temps réel et au lien entre vision et commande robotique.</p>
+      <p class="lead en">Artificial perception, computer vision and robotics. As a Master 2 student in Artificial Perception and Robotics, I am interested in real-time perception and the link between vision and robot control.</p>
+      <div class="target">
+        <span class="fr">Stage de fin d'études de 6 mois à partir de <strong>mars 2027</strong> · Candidature : <strong>Real-Time Visual Servoing for Industrial Robotics</strong>, Zone 404 Mars Lab, MAJI Group.</span>
+        <span class="en">6-month final-year internship from <strong>March 2027</strong> · Application: <strong>Real-Time Visual Servoing for Industrial Robotics</strong>, Zone 404 Mars Lab, MAJI Group.</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="#projets"><span class="fr">Voir mes projets</span><span class="en">See my projects</span></a>
+        <a class="btn" href="#stage"><span class="fr">Le stage</span><span class="en">The internship</span></a>
+        <a class="btn" data-gh="profile" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Animation: camera-on-arm tracking a part on a conveyor -->
+    <div class="robot">
+      <svg id="robotAnim" viewBox="0 0 600 340" role="img" aria-label="Un bras robotique avec caméra suit une pièce sur un convoyeur / A robot arm with a camera tracks a part on a conveyor">
+        <rect class="belt" x="30" y="270" width="540" height="24" rx="12"/>
+        <line class="belt-line" x1="48" y1="282" x2="552" y2="282"/>
+        <rect class="mount" x="266" y="10" width="68" height="26" rx="7"/>
+        <path id="cone" class="cone" d="M0 0L0 0L0 0Z"/>
+        <line id="l1" class="link" x1="300" y1="36" x2="300" y2="36"/>
+        <line id="l2" class="link link2" x1="300" y1="36" x2="300" y2="36"/>
+        <circle id="j0" class="joint" cx="300" cy="36" r="10"/>
+        <circle id="j1" class="joint" cx="300" cy="36" r="9"/>
+        <rect id="cam" class="cam" x="0" y="0" width="22" height="14" rx="4"/>
+        <g id="partG">
+          <rect id="part" class="part" x="0" y="236" width="46" height="34" rx="5"/>
+          <rect id="detect" class="detect" x="0" y="228" width="58" height="48" rx="4"/>
+          <text id="detLabel" class="det-label" x="0" y="222"><tspan class="fr">suivi</tspan><tspan class="en">tracking</tspan></text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARCOURS ============ -->
+<section id="parcours">
+  <p class="eyebrow"><span class="fr">Parcours</span><span class="en">Background</span></p>
+  <h2 class="fr">De Boumerdès à Clermont-Ferrand</h2>
+  <h2 class="en">From Boumerdès to Clermont-Ferrand</h2>
+  <div class="about">
+    <div class="avatar" aria-hidden="true">YM</div>
+    <div>
+      <ol class="timeline">
+        <li>
+          <span class="when">2019 – 2022</span>
+          <h3 class="fr">Licence en Génie Électrique et Électronique</h3>
+          <h3 class="en">Bachelor's in Electrical and Electronic Engineering</h3>
+          <p>IGEE (ex-INELEC) · Boumerdès, Algérie · <span class="fr">formation en anglais</span><span class="en">taught in English</span></p>
+          <p class="fr">Conception de systèmes à microprocesseurs.</p>
+          <p class="en">Microprocessor system design.</p>
+        </li>
+        <li>
+          <span class="when">2022 – 2024</span>
+          <h3 class="fr">Master en Automatique (Control Engineering)</h3>
+          <h3 class="en">Master's in Control Engineering</h3>
+          <p>IGEE (ex-INELEC) · Boumerdès, Algérie · <span class="fr">formation en anglais</span><span class="en">taught in English</span></p>
+          <p class="fr">Systèmes de commande numérique, implémentation de commandes numériques, commande optimale.</p>
+          <p class="en">Digital control systems, digital control implementation, optimal control.</p>
+        </li>
+        <li>
+          <span class="when">2025 – 2027</span>
+          <h3 class="fr">Master Automatique et Robotique — Perception Artificielle et Robotique</h3>
+          <h3 class="en">Master's in Control and Robotics — Artificial Perception and Robotics</h3>
+          <p>École universitaire de physique et d'ingénierie, Université Clermont Auvergne · Clermont-Ferrand · <span class="fr">formation en anglais</span><span class="en">taught in English</span></p>
+          <p class="fr">Commande des systèmes robotiques, optimisation et IA, apprentissage pour la robotique, vision artificielle.</p>
+          <p class="en">Control of robotic systems, optimisation and AI, learning for robotics, computer vision.</p>
+        </li>
+      </ol>
+      <div class="facts">
+        <span class="chip">Tamazight (<span class="fr">natif</span><span class="en">native</span>)</span>
+        <span class="chip"><span class="fr">Français</span><span class="en">French</span> (<span class="fr">courant</span><span class="en">fluent</span>)</span>
+        <span class="chip"><span class="fr">Anglais</span><span class="en">English</span> (<span class="fr">courant</span><span class="en">fluent</span>)</span>
+        <span class="chip"><span class="fr">Arabe</span><span class="en">Arabic</span> (<span class="fr">courant</span><span class="en">fluent</span>)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <p class="eyebrow"><span class="fr">Expériences</span><span class="en">Experience</span></p>
+  <h2 class="fr">Vision, contrôle et systèmes industriels</h2>
+  <h2 class="en">Vision, control and industrial systems</h2>
+  <div class="cards">
+
+    <article class="card">
+      <div class="xp-head">
+        <div class="tags"><span class="chip">YOLO</span><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Deep learning</span></div>
+        <p class="meta"><span class="fr">TER · Mai – Juillet 2026</span><span class="en">Research project · May – July 2026</span><br>Institut Pascal · Clermont-Ferrand</p>
+        <h3 class="fr">Ingénieur en vision par ordinateur et IA</h3>
+        <h3 class="en">Computer vision and AI engineer</h3>
+      </div>
+      <ul class="fr">
+        <li><strong>Détection de petits objets :</strong> pipeline de détection de petits objets dans des images de bioréacteurs avec un modèle YOLO.</li>
+        <li><strong>Application scientifique :</strong> application Streamlit intégrant une interface utilisateur, la gestion des flux d'images et la visualisation des résultats, au-delà du simple notebook.</li>
+        <li><strong>Paramètres physiques :</strong> calcul et analyse de paramètres physiques à partir des données extraites des images.</li>
+      </ul>
+      <ul class="en">
+        <li><strong>Small-object detection:</strong> pipeline detecting small objects in bioreactor images with a YOLO model.</li>
+        <li><strong>Scientific application:</strong> Streamlit app with a user interface, image-stream handling and results visualisation, beyond a notebook prototype.</li>
+        <li><strong>Physical parameters:</strong> computation and analysis of physical parameters from the data extracted from the images.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <div class="xp-head">
+        <div class="tags"><span class="chip">Siemens S7-1500R</span><span class="chip">TIA Portal V16</span><span class="chip">WinCC</span></div>
+        <p class="meta"><span class="fr">Stage · Février – Juin 2024</span><span class="en">Internship · Feb – June 2024</span><br>LM ELECTRIQUE · Alger</p>
+        <h3 class="fr">Ingénieur en automatique</h3>
+        <h3 class="en">Control engineer</h3>
+      </div>
+      <ul class="fr">
+        <li><strong>Automatisation sur PLC :</strong> système de contrôle fiable sur automates Siemens S7-1500R avec TIA Portal V16.</li>
+        <li><strong>SCADA :</strong> système de supervision et d'acquisition de données avec WinCC RT Advanced.</li>
+        <li><strong>Temps réel :</strong> surveillance des processus en temps réel pour améliorer la supervision opérationnelle.</li>
+        <li><strong>Archivage :</strong> journalisation et archivage des données pour l'analyse et l'optimisation des performances.</li>
+      </ul>
+      <ul class="en">
+        <li><strong>PLC automation:</strong> reliable control system on Siemens S7-1500R PLCs with TIA Portal V16.</li>
+        <li><strong>SCADA:</strong> supervision and data-acquisition system with WinCC RT Advanced.</li>
+        <li><strong>Real time:</strong> real-time process monitoring to improve operational supervision.</li>
+        <li><strong>Archiving:</strong> data logging and archiving for performance analysis and optimisation.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <div class="xp-head">
+        <div class="tags"><span class="chip"><span class="fr">Génie électrique</span><span class="en">Electrical engineering</span></span><span class="chip"><span class="fr">Maintenance</span><span class="en">Maintenance</span></span></div>
+        <p class="meta"><span class="fr">Stage · Juin – Juillet 2023</span><span class="en">Internship · June – July 2023</span><br>ENAFOR · Hassi Messaoud</p>
+        <h3 class="fr">Ingénieur en génie électrique</h3>
+        <h3 class="en">Electrical engineering intern</h3>
+      </div>
+      <ul class="fr">
+        <li>Contrôle et surveillance d'une salle SCR.</li>
+        <li>Électricité sur une sonde pétrolière de work-over.</li>
+        <li>Suivi du fonctionnement des équipements électriques et des systèmes de commande de la sonde.</li>
+        <li>Observation des opérations de maintenance et de diagnostic des installations.</li>
+      </ul>
+      <ul class="en">
+        <li>Control and monitoring of an SCR room.</li>
+        <li>Electrical work on a work-over oil rig.</li>
+        <li>Following the operation of the rig's electrical equipment and control systems.</li>
+        <li>Observing maintenance and diagnostic operations on the installations.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PROJETS ============ -->
+<section id="projets">
+  <p class="eyebrow"><span class="fr">Projets</span><span class="en">Projects</span></p>
+  <h2 class="fr">Projets de recherche et académiques</h2>
+  <h2 class="en">Research and academic projects</h2>
+  <div class="cards">
+
+    <article class="card">
+      <div class="tags"><span class="chip">Python</span><span class="chip">Gymnasium</span><span class="chip">PPO</span><span class="chip"><span class="fr">En cours</span><span class="en">In progress</span></span></div>
+      <h3 class="fr">Apprentissage par renforcement pour un robot manipulateur</h3>
+      <h3 class="en">Reinforcement learning for a robot manipulator</h3>
+      <p class="desc fr">Projet en cours : entraînement d'une politique de commande pour un robot manipulateur avec l'algorithme PPO dans un environnement Gymnasium.</p>
+      <p class="desc en">Ongoing project: training a control policy for a robot manipulator with the PPO algorithm in a Gymnasium environment.</p>
+      <a class="link" data-gh="repo" data-repo="rl-manipulator" href="https://github.com/YOUR_USERNAME/rl-manipulator" target="_blank" rel="noopener"><span class="fr">Voir le code →</span><span class="en">View the code →</span></a>
+    </article>
+
+    <article class="card">
+      <div class="tags"><span class="chip">ROS 2</span><span class="chip">Gazebo</span><span class="chip">LiDAR</span><span class="chip">Python</span></div>
+      <h3 class="fr">Simulation d'un robot mobile autonome</h3>
+      <h3 class="en">Autonomous mobile robot simulation</h3>
+      <p class="desc fr">Simulation du robot LIMO sous ROS 2 et Gazebo, avec évitement d'obstacles basé sur les données LiDAR.</p>
+      <p class="desc en">Simulation of the LIMO robot in ROS 2 and Gazebo, with obstacle avoidance based on LiDAR data.</p>
+      <a class="link" data-gh="repo" data-repo="limo-obstacle-avoidance" href="https://github.com/YOUR_USERNAME/limo-obstacle-avoidance" target="_blank" rel="noopener"><span class="fr">Voir le code →</span><span class="en">View the code →</span></a>
+    </article>
+
+    <article class="card">
+      <div class="tags"><span class="chip">Arduino</span><span class="chip">C++</span><span class="chip"><span class="fr">Capteurs IR</span><span class="en">IR sensors</span></span></div>
+      <h3 class="fr">Robot suiveur de ligne</h3>
+      <h3 class="en">Line-following robot</h3>
+      <p class="desc fr">Robot mobile autonome qui suit une trajectoire à partir de capteurs infrarouges, programmé en C++ sur Arduino.</p>
+      <p class="desc en">Autonomous mobile robot that follows a path using infrared sensors, programmed in C++ on Arduino.</p>
+      <a class="link" data-gh="repo" data-repo="line-follower-robot" href="https://github.com/YOUR_USERNAME/line-follower-robot" target="_blank" rel="noopener"><span class="fr">Voir le code →</span><span class="en">View the code →</span></a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ LE STAGE ============ -->
+<section id="stage">
+  <p class="eyebrow"><span class="fr">Le stage</span><span class="en">The internship</span></p>
+  <h2 class="fr">Ma lecture du projet de visual servoing</h2>
+  <h2 class="en">How I read the visual servoing project</h2>
+  <p class="lead fr" style="margin-bottom:28px">Pour saisir une pièce sur un convoyeur ou suivre une pièce en mouvement, le robot doit percevoir et adapter sa trajectoire en temps réel. Voici la chaîne telle que je la comprends.</p>
+  <p class="lead en" style="margin-bottom:28px">To pick a part from a conveyor or track a moving workpiece, the robot must perceive and adapt its trajectory in real time. Here is the chain as I understand it.</p>
+
+  <div class="pipe">
+    <svg viewBox="0 0 880 230" role="img" aria-label="Pipeline de visual servoing / Visual servoing pipeline">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff7a3d"/></marker></defs>
+      <g>
+        <rect class="box" x="10" y="30" width="180" height="80" rx="14"/>
+        <rect class="box" x="240" y="30" width="180" height="80" rx="14"/>
+        <rect class="box" x="470" y="30" width="180" height="80" rx="14"/>
+        <rect class="box" x="700" y="30" width="170" height="80" rx="14"/>
+        <path class="arrow" d="M190 70H238" marker-end="url(#ah)"/>
+        <path class="arrow" d="M420 70H468" marker-end="url(#ah)"/>
+        <path class="arrow" d="M650 70H698" marker-end="url(#ah)"/>
+      </g>
+      <g text-anchor="middle" font-size="15" font-weight="600">
+        <text class="fr" x="100" y="68">Acquisition</text><text class="en" x="100" y="68">Acquisition</text>
+        <text class="fr" x="330" y="68">Perception et suivi</text><text class="en" x="330" y="68">Perception and tracking</text>
+        <text class="fr" x="560" y="68">Pose / vitesse</text><text class="en" x="560" y="68">Pose / velocity</text>
+        <text class="fr" x="785" y="68">Commande robot</text><text class="en" x="785" y="68">Robot command</text>
+      </g>
+      <g text-anchor="middle" class="sub" font-size="11">
+        <text class="sub fr" x="100" y="90">caméra · image</text><text class="sub en" x="100" y="90">camera · image</text>
+        <text class="sub fr" x="330" y="90">classique vs IA</text><text class="sub en" x="330" y="90">classical vs AI</text>
+        <text class="sub fr" x="560" y="90">estimation 3D</text><text class="sub en" x="560" y="90">3D estimation</text>
+        <text class="sub fr" x="785" y="90">consigne temps réel</text><text class="sub en" x="785" y="90">real-time setpoint</text>
+      </g>
+      <rect class="base" x="10" y="145" width="860" height="70" rx="14"/>
+      <g text-anchor="middle" font-size="13" font-weight="600">
+        <text class="fr" x="440" y="175">Fondations : calibration caméra-robot · repères et transformations · synchronisation · latence</text>
+        <text class="en" x="440" y="175">Foundations: camera-to-robot calibration · coordinate frames · synchronisation · latency</text>
+      </g>
+      <text class="sub fr" text-anchor="middle" x="440" y="197" font-size="11">Validation sur banc réel : latence, précision, robustesse, reproductibilité</text>
+      <text class="sub en" text-anchor="middle" x="440" y="197" font-size="11">Validation on a real test bench: latency, accuracy, robustness, reproducibility</text>
+    </svg>
+  </div>
+
+  <h3 class="fr" style="margin:34px 0 14px">Ce que j'apporte déjà</h3>
+  <h3 class="en" style="margin:34px 0 14px">What I already bring</h3>
+  <table>
+    <thead><tr>
+      <th><span class="fr">Attendu du stage</span><span class="en">Expected for the internship</span></th>
+      <th><span class="fr">Mon expérience</span><span class="en">My experience</span></th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="fr">Vision par ordinateur (OpenCV), Python</span><span class="en">Computer vision (OpenCV), Python</span></td>
+        <td><span class="fr">Vision par ordinateur avec YOLO et OpenCV ; pipeline de détection de petits objets à l'Institut Pascal ; Master 2 en perception artificielle.</span><span class="en">Computer vision with YOLO and OpenCV; small-object detection pipeline at Institut Pascal; Master 2 in artificial perception.</span></td>
+      </tr>
+      <tr>
+        <td><span class="fr">Génie logiciel, au-delà du notebook</span><span class="en">Software engineering beyond notebooks</span></td>
+        <td><span class="fr">Application Streamlit complète (interface, flux d'images, résultats) ; programmation orientée objet, Git / GitHub.</span><span class="en">Complete Streamlit application (interface, image streams, results); object-oriented programming, Git / GitHub.</span></td>
+      </tr>
+      <tr>
+        <td><span class="fr">ROS 2, C++, Linux</span><span class="en">ROS 2, C++, Linux</span></td>
+        <td><span class="fr">C / C++ et Python sous Ubuntu ; simulation du robot mobile LIMO avec ROS 2 et Gazebo (évitement d'obstacles par LiDAR).</span><span class="en">C / C++ and Python on Ubuntu; simulation of the LIMO mobile robot with ROS 2 and Gazebo (LiDAR obstacle avoidance).</span></td>
+      </tr>
+      <tr>
+        <td><span class="fr">Deep learning, PyTorch</span><span class="en">Deep learning, PyTorch</span></td>
+        <td><span class="fr">Modèle YOLO sur images réelles de bioréacteurs ; PyTorch ; apprentissage par renforcement (PPO) pour un robot manipulateur.</span><span class="en">YOLO model on real bioreactor images; PyTorch; reinforcement learning (PPO) for a robot manipulator.</span></td>
+      </tr>
+      <tr>
+        <td><span class="fr">Automatique et commande</span><span class="en">Control engineering</span></td>
+        <td><span class="fr">Master en Automatique (commande numérique, commande optimale) ; commande des systèmes robotiques en Master 2 ; Matlab / Simulink.</span><span class="en">Master's in Control Engineering (digital control, optimal control); control of robotic systems in Master 2; Matlab / Simulink.</span></td>
+      </tr>
+      <tr>
+        <td><span class="fr">Contexte industriel et temps réel</span><span class="en">Industrial and real-time context</span></td>
+        <td><span class="fr">Supervision SCADA et surveillance temps réel chez LM ELECTRIQUE ; stage en environnement industriel chez ENAFOR.</span><span class="en">SCADA supervision and real-time monitoring at LM ELECTRIQUE; internship in an industrial environment at ENAFOR.</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="fr" style="margin:34px 0 14px">Ce que je veux approfondir</h3>
+  <h3 class="en" style="margin:34px 0 14px">What I want to go deeper on</h3>
+  <div class="facts" style="margin-top:0">
+    <span class="chip"><span class="fr">Calibration caméra-robot (hand-eye)</span><span class="en">Camera-to-robot (hand-eye) calibration</span></span>
+    <span class="chip"><span class="fr">Suivi : flux optique et features classiques</span><span class="en">Tracking: optical flow and classical features</span></span>
+    <span class="chip"><span class="fr">Asservissement visuel (IBVS / PBVS)</span><span class="en">Visual servoing (IBVS / PBVS)</span></span>
+    <span class="chip"><span class="fr">Gestion de la latence</span><span class="en">Latency management</span></span>
+    <span class="chip"><span class="fr">VLM / VLA pour la perception</span><span class="en">VLM / VLA for perception</span></span>
+  </div>
+</section>
+
+<!-- ============ COMPETENCES ============ -->
+<section id="competences">
+  <p class="eyebrow"><span class="fr">Compétences</span><span class="en">Skills</span></p>
+  <h2 class="fr">Boîte à outils</h2>
+  <h2 class="en">Toolbox</h2>
+  <div class="skills">
+    <div class="card">
+      <h3 class="fr">Perception et IA</h3><h3 class="en">Perception and AI</h3>
+      <p>YOLO, OpenCV, PyTorch, <span class="fr">détection d'objets, apprentissage par renforcement</span><span class="en">object detection, reinforcement learning</span>, Streamlit.</p>
+    </div>
+    <div class="card">
+      <h3 class="fr">Robotique et logiciel</h3><h3 class="en">Robotics and software</h3>
+      <p>C / C++, Python, Linux (Ubuntu), ROS 2, Gazebo, Git / GitHub, <span class="fr">programmation orientée objet</span><span class="en">object-oriented programming</span>.</p>
+    </div>
+    <div class="card">
+      <h3 class="fr">Automatique</h3><h3 class="en">Control and automation</h3>
+      <p>Matlab / Simulink, Siemens TIA Portal V16, Control Expert, WinCC Runtime, LabVIEW, Node-RED.</p>
+    </div>
+    <div class="card">
+      <h3 class="fr">Matériel et CAO</h3><h3 class="en">Hardware and CAD</h3>
+      <p><span class="fr">Automates Siemens et Mitsubishi, FPGA (VHDL), Arduino, Siemens NX.</span><span class="en">Siemens and Mitsubishi PLCs, FPGA (VHDL), Arduino, Siemens NX.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OBJECTIF ============ -->
+<section class="goal" id="objectif">
+  <p class="eyebrow"><span class="fr">Objectif</span><span class="en">Goal</span></p>
+  <h2 class="fr">Concevoir, tester, intégrer.</h2>
+  <h2 class="en">Design, test, integrate.</h2>
+  <p class="fr">Je souhaite mettre mes compétences au service de solutions robotiques intelligentes et de leur intégration sur des systèmes industriels réels, puis évoluer vers un poste d'ingénieur R&amp;D en robotique. Ce stage, de la conception à l'intégration sur un vrai robot, correspond à ma façon de travailler : rigueur expérimentale, autonomie et code maintenable.</p>
+  <p class="en">I want to put my skills to work on intelligent robotic solutions and their integration on real industrial systems, then grow into an R&amp;D robotics engineer role. This internship, from design to integration on a real robot, matches how I like to work: experimental rigour, autonomy and maintainable code.</p>
+  <p class="fr">Mes coordonnées figurent dans le CV joint à ma candidature.</p>
+  <p class="en">My contact details are in the CV attached to my application.</p>
+</section>
+
+<footer>© 2026 Yanis Moussaoui</footer>
+
+<script>
+  // Set your GitHub username (e.g. "yanismoussaoui"). While empty, GitHub links stay hidden.
+  const GITHUB_USER = "";
+
+  document.querySelectorAll('[data-gh]').forEach(a => {
+    if (!GITHUB_USER) { a.style.display = 'none'; return; }
+    a.href = a.dataset.gh === 'profile'
+      ? 'https://github.com/' + GITHUB_USER
+      : 'https://github.com/' + GITHUB_USER + '/' + a.dataset.repo;
+  });
+
+  // Language toggle
+  const body = document.body, btn = document.getElementById('langBtn');
+  function setLang(l) {
+    body.dataset.lang = l;
+    document.documentElement.lang = l;
+    btn.textContent = l === 'fr' ? 'EN' : 'FR';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  let saved = 'fr';
+  try { saved = localStorage.getItem('lang') || 'fr'; } catch (e) {}
+  setLang(saved);
+  btn.addEventListener('click', () => setLang(body.dataset.lang === 'fr' ? 'en' : 'fr'));
+
+  // Robot arm tracking a part on a conveyor (2-link inverse kinematics)
+  (function () {
+    const $ = id => document.getElementById(id);
+    const l1 = $('l1'), l2 = $('l2'), j1 = $('j1'), cam = $('cam'), cone = $('cone');
+    const part = $('part'), detect = $('detect'), label = $('detLabel'), partG = $('partG');
+    const B = { x: 300, y: 36 }, L = 145, BELT_TOP = 270, PW = 46, PH = 34;
+    let tx = 300, ty = 190, t0 = null, last = null;
+
+    function draw(px) {
+      // arm follows the part with a slight lag, like a real tracking loop
+      const goalX = px, goalY = BELT_TOP - PH - 46;
+      const dx = tx - B.x, dy = ty - B.y;
+      let d = Math.hypot(dx, dy);
+      const max = 2 * L - 2;
+      let ex = tx, ey = ty;
+      if (d > max) { ex = B.x + dx / d * max; ey = B.y + dy / d * max; d = max; }
+      const a = Math.atan2(ey - B.y, ex - B.x);
+      const k = Math.acos((d * d + L * L - L * L) / (2 * d * L));
+      const c1 = { x: B.x + L * Math.cos(a - k), y: B.y + L * Math.sin(a - k) };
+      const c2 = { x: B.x + L * Math.cos(a + k), y: B.y + L * Math.sin(a + k) };
+      const e = c1.y < c2.y ? c1 : c2; // elbow up
+      l1.setAttribute('x2', e.x); l1.setAttribute('y2', e.y);
+      l2.setAttribute('x1', e.x); l2.setAttribute('y1', e.y);
+      l2.setAttribute('x2', ex);  l2.setAttribute('y2', ey);
+      j1.setAttribute('cx', e.x); j1.setAttribute('cy', e.y);
+      cam.setAttribute('x', ex - 11); cam.setAttribute('y', ey + 4);
+      const top = BELT_TOP - PH;
+      cone.setAttribute('d', 'M' + ex + ' ' + (ey + 18) + 'L' + (px - PW / 2 - 6) + ' ' + top + 'L' + (px + PW / 2 + 6) + ' ' + top + 'Z');
+      part.setAttribute('x', px - PW / 2);
+      detect.setAttribute('x', px - PW / 2 - 6);
+      label.setAttribute('x', px - PW / 2 - 6);
+      const edge = Math.min(px - 60, 540 - px);
+      partG.style.opacity = Math.max(0, Math.min(1, edge / 30));
+      return { goalX, goalY };
+    }
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      tx = 300; ty = 190; draw(300); return;
+    }
+    function frame(ts) {
+      if (t0 === null) { t0 = ts; last = ts; }
+      const dt = Math.min(0.05, (ts - last) / 1000); last = ts;
+      const px = 60 + (((ts - t0) / 1000) * 55) % 480;
+      const g = draw(px);
+      const f = 1 - Math.exp(-dt * 6);
+      tx += (g.goalX - tx) * f; ty += (g.goalY - ty) * f;
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+</script>
+</body>
+</html>
